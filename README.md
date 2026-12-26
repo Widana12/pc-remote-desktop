@@ -19,7 +19,7 @@ It runs the PC agent for you, shows the pairing information, answers the phone's
 - **Pairing window** — PC name, LAN address (copy), MAC address, last phone connection, pairing code (Show / Hide / Copy), power buttons and Open at login.
 - **Power controls** — lock, sleep, restart and shut down from the window or the tray menu. Restart and shut down ask first; the PC waits 5 seconds so the phone can still cancel.
 - **Tray icon** — closing the window keeps the app in the tray. The tray menu shows the status, copies the pairing code or address, has the power controls, Open at login, and Quit.
-- **Open at login** — start PC Remote automatically when you sign in to Windows.
+- **Open at login** — starts PC Remote hidden in the tray when you sign in to Windows, with no taskbar button. Click the tray icon to open the window on the taskbar.
 
 The phone side is the Android app in [pc-control-android-app](https://github.com/Widana12/pc-control-android-app).
 

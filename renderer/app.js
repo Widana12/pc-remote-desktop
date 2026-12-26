@@ -104,7 +104,7 @@ document.querySelectorAll('[data-power]').forEach((button) => {
 $('loginToggle').addEventListener('change', async (event) => {
   const value = await window.pcRemote.setOpenAtLogin(event.target.checked);
   event.target.checked = Boolean(value);
-  toast(value ? 'PC Remote will open at login' : 'Open at login turned off');
+  toast(value ? 'PC Remote will start hidden in the tray at login' : 'Open at login turned off');
 });
 
 $('quit').addEventListener('click', () => {
