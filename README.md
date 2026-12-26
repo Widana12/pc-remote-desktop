@@ -12,7 +12,7 @@ It runs the PC agent for you, shows the pairing information, answers the phone's
 
 ## Features
 
-- **Runs the agent for you** — starts the bundled `pc-agent/server.mjs` with the built-in Node (no Node install needed) and restarts it automatically if it stops. From 1.7.0 the bundled agent includes the YouTube remote: the phone can see what is playing in Chrome and pause, seek, skip and pick tracks from the mix. From 1.7.1 the queue and Up next are read from YouTube's playlist panel so they match what next/previous play.
+- **Runs the agent for you** — starts the bundled `pc-agent/server.mjs` with the built-in Node (no Node install needed) and restarts it automatically if it stops. From 1.7.0 the bundled agent includes the YouTube remote: the phone can see what is playing in Chrome and pause, seek, skip and pick tracks from the mix. From 1.7.1 the queue and Up next are read from YouTube's playlist panel so they match what next/previous play. From 1.7.2 playing a song from the phone reuses the existing YouTube tab in Chrome (navigates it in place) instead of opening a new tab on every play.
 - **Random pairing code** — on first run the app creates `%APPDATA%\PC Remote\config.json` with port `8787` and a fresh random 8-character code. Nothing is bundled with the exe, so every PC gets its own code.
 - **New code** — asks for confirmation, writes a new random code and restarts the agent. Your phone needs the new code to connect again.
 - **Auto search** — the agent answers discovery probes on **UDP 8788**, so **Auto search for PC** in the phone app finds this PC (name, address, port, MAC) without typing anything.
