@@ -12,7 +12,7 @@ It runs the PC agent for you, shows the pairing information, answers the phone's
 
 ## Features
 
-- **Runs the agent for you** — starts the bundled `pc-agent/server.mjs` with the built-in Node (no Node install needed) and restarts it automatically if it stops.
+- **Runs the agent for you** — starts the bundled `pc-agent/server.mjs` with the built-in Node (no Node install needed) and restarts it automatically if it stops. From 1.7.0 the bundled agent includes the YouTube remote: the phone can see what is playing in Chrome and pause, seek, skip and pick tracks from the mix.
 - **Random pairing code** — on first run the app creates `%APPDATA%\PC Remote\config.json` with port `8787` and a fresh random 8-character code. Nothing is bundled with the exe, so every PC gets its own code.
 - **New code** — asks for confirmation, writes a new random code and restarts the agent. Your phone needs the new code to connect again.
 - **Auto search** — the agent answers discovery probes on **UDP 8788**, so **Auto search for PC** in the phone app finds this PC (name, address, port, MAC) without typing anything.
@@ -30,7 +30,7 @@ The phone side is the Android app in [pc-control-android-app](https://github.com
 3. The tray and the window poll `GET /api/status` every 2 seconds to show whether the agent is running, the agent version and the last phone that connected.
 4. Power buttons go through the local agent API (restart/shutdown wait 5 s before acting); **New code** writes a new random token to the config and restarts the agent.
 
-The portable exe bundles a copy of pc-agent (`server.mjs`, `input-helper.ps1`, `music-play.ps1`, and `app/` with the published APK — no `config.json`).
+The portable exe bundles a copy of pc-agent (`server.mjs`, `input-helper.ps1`, `music-play.ps1`, `yt-helper.ps1`, and `app/` with the published APK — no `config.json`).
 
 ## Firewall
 

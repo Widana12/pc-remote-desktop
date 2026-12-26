@@ -1,7 +1,7 @@
 {
   "name": "pc-remote-desktop",
   "productName": "PC Remote",
-  "version": "1.6.1",
+  "version": "1.7.0",
   "private": true,
   "description": "PC companion for PC Remote — tray app with pairing info, auto search responder and power controls",
   "author": "Senryuu",
@@ -33,6 +33,7 @@
           "server.mjs",
           "input-helper.ps1",
           "music-play.ps1",
+          "yt-helper.ps1",
           "app/**"
         ]
       }
